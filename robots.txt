@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/doctorindex-google-indexing-checker-for-search-console-php-script/sitemap.xml
